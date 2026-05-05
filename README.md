@@ -1,0 +1,1 @@
+Inference of the tiny model Yolov7 using openCV DNN does work worse than inference using ONNX or TensorRT. In many cases we can see that the object was not detected at all or the box did not embrace the object completely.
